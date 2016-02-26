@@ -4,7 +4,10 @@ I follow this tuto to create the repo:[Upload Project to git](http://www.adictos
 
 # Install bootstrap
 
-1. Change to directory ../grails-app/assets/javascript/
-2. Make dir third-party
-3. Execute `nvm use 5.0` (npm must be installed)
-4. Execute `bower install bootstrap`
+1. In root project, execute `bower init` and define the options: name, hompage, author, license (MIT)
+2. Change to directory ../grails-app/assets/javascript/
+3. Make dir third-party and cd into
+4. Execute `nvm use 5.0` (npm must be installed)
+5. Execute `bower install bootstrap`
+
+
