@@ -10,4 +10,6 @@ I follow this tuto to create the repo:[Upload Project to git](http://www.adictos
 4. Execute `nvm use 5.0` (npm must be installed)
 5. Execute `bower install bootstrap`
 
+I help me of this pages: (http://www.synbioz.com/blog/bower), (http://getbootstrap.com/getting-started/)
+
 
