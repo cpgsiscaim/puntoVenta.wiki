@@ -16,4 +16,4 @@ I help me of this pages: [Bower](http://www.synbioz.com/blog/bower), [Bootstrap]
 
 [Bootstrap 3 Datepicker](http://eonasdan.github.io/bootstrap-datetimepicker/Installing/)
 
-
+_Note:_ The lines inserted in main layout head, they was changed using tag asset, and the first line was wrong. The src attribute is: bower_components/jquery/**dist**/jquery.min.js
