@@ -12,4 +12,8 @@ I follow this tuto to create the repo:[Upload Project to git](http://www.adictos
 
 I help me of this pages: [Bower](http://www.synbioz.com/blog/bower), [Bootstrap](http://getbootstrap.com/getting-started/)
 
+# Install Bootstrap 3 Datepicker
+
+[Bootstrap 3 Datepicker](http://eonasdan.github.io/bootstrap-datetimepicker/Installing/)
+
 
